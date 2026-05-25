@@ -1,0 +1,452 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding-top: 80px;
+    background-color: black;
+}
+.img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+    position: relative;
+    left: 30px;
+      animation: slideLeft 1.5s ease-out forwards;
+}
+@keyframes slideLeft {
+    0% {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.name span{
+  position: relative;
+  opacity: 0;
+  animation: slideRight 2.5s ease-out forwards;
+}
+@keyframes slideRight {
+    0% {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.typing-text span {
+    position: relative;
+}
+/* .typing-text span::before{
+    content: "";
+    position: absolute;
+   
+     animation: words 2s steps(12) infinite; */
+
+.typing-text span::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    border-left: 3px solid #b7bf96;
+     
+    background-color: black;
+    animation: cursor 4s steps(12) infinite;
+}
+
+@keyframes cursor{
+    40% , 60%{
+        left: 100%;
+    }
+    
+     100%{
+        left: 0;
+    } 
+}
+.logo{
+    position: relative;
+    left: 100px;
+    cursor: default;
+    opacity: 0;
+    animation: slideRight 1s ease-out forwards;
+}
+@keyframes slideRight {
+    0% {
+       transform: translateX(-100px);
+       opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.navbar{
+
+        position: relative; 
+        right: 100px;
+        background-color: black;
+
+}
+.one{
+    position: relative;
+   animation: slideTop .5s ease forwards;
+
+}
+@keyframes slideTop {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.one:hover{
+    color: #b7bf96;
+     border-bottom: #b7bf96 2px solid;
+    border-radius: 15px;
+}
+.hero {
+    overflow-x: hidden;
+    position: relative;
+    margin-top: 20px;
+    padding: 0 2rem;
+    
+}
+
+    /* From Uiverse.io by BHARGAVPATEL1244 */ 
+/* From Uiverse.io by BHARGAVPATEL1244 */ 
+.btn1 {
+ outline: none;
+ cursor: pointer;
+ border: 2px solid #b7bf96;
+ padding: 5px 20px;
+ margin: 0;
+ font-family: inherit;
+ font-size: inherit;
+ position: relative;
+ display: inline-block;
+ letter-spacing: 0.05rem;
+ font-weight: 700;
+ font-size: 17px;
+ border-radius: 500px;
+ 
+ background: #9a7fa6;
+ color: #b7bf96;
+}
+
+.btn1 span {
+ position: relative;
+ z-index: 10;
+ transition: color 0.4s;
+}
+
+.btn1:hover span {
+ color:black;
+
+}
+
+.btn1::before,
+.btn1::after {
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ z-index: 0;
+ 
+}
+
+.btn1::before {
+ content: "";
+background-color:black;
+ width: 120%;
+ left: -10%;
+ transform: skew(30deg);
+ transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn1:hover::before {
+ transform: translate3d(100%, 0, 0);
+ 
+}
+/* From Uiverse.io by Na3ar-17 */ 
+.container1 {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ overflow-x: hidden;
+ position: relative;
+ left:10px;
+}
+
+.label {
+  background-color: transparent;
+  border: 2px solid #9a7fa6;
+  display: flex;
+  align-items: center;
+  border-radius: 30px;
+  width: 140px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  padding: 3px;
+  position: relative;
+  
+}
+
+.label::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  width: 8px;
+  height: 8px;
+  transition: all 0.4s ease;
+  border-radius: 100%;
+  margin: auto;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.label .input {
+  display: none;
+}
+
+.label .title {
+  font-size: 15px;
+  color: #fff;
+  transition: all 0.4s ease;
+  position: absolute;
+  left: 35px;
+  
+  text-align: center;
+}
+
+.label .title:last-child {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.label .circle {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background-color: #9a7fa6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.4s ease;
+  position: relative;
+  box-shadow: 0 0 0 0 rgb(255, 255, 255);
+  overflow: hidden;
+}
+
+.label .circle .icon {
+  color: #fff;
+  width: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease;
+}
+
+.label .circle .square {
+  aspect-ratio: 1;
+  width: 20px;
+  border-radius: 2px;
+  background-color: #fff;
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease;
+} 
+
+/* From Uiverse.io by david-mohseni */ 
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background-color: #9a7fa6;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: black;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+.wrapper{
+    position: relative;
+   
+     
+}
+  .about{
+  font-size: 40px;
+  font-weight: 700;
+  color: #9a7fa6;
+ text-shadow: #9a7fa6 4px 4px 4px;
+     animation: slideRight 1s ease-out forwards;
+     
+}
+.heading2{
+    font-size: 20px;
+    font-weight: 500;
+    color:#9a7fa6;
+    
+}
+.aboutimg{
+    height: 600px;
+    width: 600px;
+}
+@keyframes slideRight {
+    0% {
+       transform: translateX(-100px);
+       opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.aboutbox{
+   padding: 20px;
+    margin: 0 auto;
+}
+
+.abouttext{
+    font-size: 40px;
+    font-weight: 700;
+    color:#9a7fa6;
+   
+}
+
+
+/* From Uiverse.io by Creatlydev */ 
+ .btn-github {
+  cursor: pointer;
+  display: flex;
+  gap: 0.5rem;
+  border: none;
+
+  transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border-radius: 100px;
+  font-weight: 800;
+  place-content: center;
+
+  padding: 0.75rem 1rem;
+  font-size: 0.825rem;
+  line-height: 1rem;
+
+  background-color: rgba(0, 0, 0, 0.4);
+  box-shadow:
+    inset 0 1px 0 0 #b7bf96,
+    inset 0 0 0 1px #9a7fa6;
+  color: #b7bf96;
+}
+
+.btn-github:hover {
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+    inset 0 0 0 1px rgba(252, 232, 3, 0.08);
+  color: #9a7fa6;
+  transform: translate(0, -0.25rem);
+  background-color: rgba(0, 0, 0, 0.5);
+}  
+ .crd:hover{
+    transition: all 0.3s ease;
+   transform:scale(1.05);
+   box-shadow: 0 0 10px #9a7fa6;
+ }
